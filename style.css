@@ -1,0 +1,15 @@
+body{
+    text-align: center;
+    font-family: Arial;
+}
+
+nav{
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+}
